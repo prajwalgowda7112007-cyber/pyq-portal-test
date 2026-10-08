@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --color-navy: #0B1D3A;
+  --color-navy-light: #12284A;
+  --color-gold: #C9A227;
+  --color-gold-light: #E8C547;
+  --color-cream: #F8F5F0;
+  --color-card: #FFFFFF;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  margin: 0;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
